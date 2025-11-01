@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Document</title>
+<link href="style.css" rel="stylesheet"/>
+<link href="rispansive.css" rel="stylesheet"/>
+<link href="image/logo.svg" rel="website icon" type="svg"/>
+<script crossorigin="anonymous" src="https://kit.fontawesome.com/08c0b23890.js"></script>
+<style>.cart-box {
+  position: fixed;
+  top: 70px;
+  left: 20px;
+  width: 300px;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  display: none;
+  z-index: 1000;
+}
+.cart-box h3 { margin-top: 0; }
+.cart-box button { margin-right: 10px; cursor: pointer; }</style></head>
+<body>
+<!-- banner top image -->
+<img alt="" class="banner-top" src="https://www.technolife.com/image/banner_TopGifDesktop_qdHLTo_673f3ebe-e9fa-45f0-891b-9324c853dfab.gif" style="width: 100%; "/>
+<!-- header -->
+<div class="header">
+<div class="nav-right">
+<img alt="" src="https://www.technolife.com/image/static_logo_techno_new.svg"/>
+<input placeholder="محصول یا برند مورد نظر خود را وارد کنید" type="text"/>
+</div>
+<div class="nav-left">
+<div class="open">
+<h3>ورود | ثبت نام</h3>
+</div>
+<div class="div-shopping-icon">
+<i class="fa-solid fa-cart-shopping"></i>
+</div>
+</div>
+</div>
+<!-- navigation -->
+<div class="navigation">
+<div class="item-navigation">
+<i class="fa-solid fa-bars"></i>
+<h4>دسته بندی </h4>
+</div>
+<div class="item-navigation">
+<i class="fa-solid fa-percent"></i>
+<h4>تکنواف</h4>
+</div>
+<div class="item-navigation">
+<i class="fa-solid fa-basket-shopping"></i>
+<h4>خرید سازمانی</h4>
+</div>
+<div class="item-navigation">
+<i class="fa-solid fa-gift"></i>
+<h4>کارت هدیه</h4>
+</div>
+<div class="item-navigation">
+<i class="fa-solid fa-wallet"></i>
+<h4>خرید اقتسادی</h4>
+</div>
+<div class="item-navigation">
+<h4 style="margin-top: 10px;">فروشنده شو</h4>
+</div>
+</div>
+<!-- slider code html -->
+<div class="slider">
+<div class="list">
+<div class="item">
+<img alt="image1" src="https://www.technolife.com/image/banner_SlideBanner_EcHQ78_57dc4496-f4ab-40a8-b340-3ff7d32a36d8.gif"/>
+</div>
+<div class="item">
+<img alt="image2" src="https://www.technolife.com/image/banner_SlideBanner_ekIkxT_cd24df99-78d7-48ea-a62c-d36910166d8f.png"/>
+</div>
+<div class="item">
+<img alt="image3" src="https://www.technolife.com/image/banner_SlideBanner_pLtnLX_83067c3b-76f8-475c-9985-071c8b8a47a8.png"/>
+</div>
+<div class="item">
+<img alt="image4" src="https://www.technolife.com/image/banner_SlideBanner_5zT6kJ_3c83a060-dbf9-49e9-b777-6fc9856463cc.png"/>
+</div>
+<div class="item">
+<img alt="image5" src="https://www.technolife.com/image/banner_SlideBanner_5zT6kJ_3c83a060-dbf9-49e9-b777-6fc9856463cc.png"/>
+</div>
+</div>
+<!--button prev and next-->
+<div class="buttons">
+<button id="prev">
+                &lt; </button>
+<button id="next">&gt;</button>
+</div>
+<!--Dots (if 5 items => 5 dots)-->
+<ul class="dots">
+<li class="active"></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+</div>
+<!-- circle image -->
+<div class="circle-banner">
+<div class="next-circle-image">
+<i class="fa-solid fa-chevron-right"></i>
+</div>
+<div class="item-circle-banner">
+<div class="item-image-circle-banner">
+<img alt="" src="https://www.technolife.com/image/banner_CircleCategories_bB8ftO_3a169020-2931-47d9-93ef-0b0bc1043762.png"/>
+</div>
+<h2>لپ تاپ</h2>
+</div>
+<div class="item-circle-banner">
+<div class="item-image-circle-banner">
+<img alt="" src="https://www.technolife.com/image/banner_CircleCategories_wy4hxI_db01a7c2-1069-4417-aa9a-693888770603.png"/>
+</div>
+<h2>گوشی موبایل</h2>
+</div>
+<div class="item-circle-banner">
+<div class="item-image-circle-banner">
+<img alt="" src="https://www.technolife.com/image/banner_CircleCategories_6x4gRz_0cd65c0d-1b86-4fb5-9609-37788665d479.png"/>
+</div>
+<h2>گوشی دکمه ای</h2>
+</div>
+<div class="item-circle-banner">
+<div class="item-image-circle-banner">
+<img alt="" src="https://www.technolife.com/image/banner_CircleCategories_sm0I5B_9efacf02-c53e-4440-af91-9054ea29a4fb.png"/>
+</div>
+<h2>لوازم جانبی</h2>
+</div>
+<div class="item-circle-banner">
+<div class="item-image-circle-banner">
+<img alt="" src="https://www.technolife.com/image/banner_CircleCategories_TFwRxh_188016f1-46d5-48cf-a0ea-8cbae0ab3e62.png"/>
+</div>
+<h2>ساعت خوشمند</h2>
+</div>
+<div class="item-circle-banner">
+<div class="item-image-circle-banner">
+<img alt="" src="https://www.technolife.com/image/banner_CircleCategories_QHsBmV_f1a9d4d7-35d6-4b5c-a41b-e029311c4dee.png"/>
+</div>
+<h2>گیمینگ</h2>
+</div>
+<div class="item-circle-banner">
+<div class="item-image-circle-banner">
+<img alt="" src="https://www.technolife.com/image/banner_CircleCategories_lVLica_0b74146e-2325-42e1-a808-399835917688.png"/>
+</div>
+<h2>تبلت</h2>
+</div>
+<div class="next-circle-image">
+<i class="fa-solid fa-chevron-left"></i>
+</div>
+</div>
+<!-- carousel product -->
+<div class="header-carousel-container">
+<h2 class="h2-off-carousel">تکنواف</h2>
+<div class="icon-carousel-all-display">
+<h2 class="display-icon">نمایش همه</h2>
+<i class="fa-solid fa-arrow-left"></i>
+</div>
+</div>
+<div class="carousel-product-container">
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-99215_4253a776-f07d-4c62-8132-789c949fbe4c.png"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">23 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-165961_c90ef4b7-0869-4955-9840-2d899a51be18.png"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">36 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-69610_dcb93d6f-a847-4fed-8ab4-d05756d05a8e.png"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 140,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">50 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-25007_c6cd77c5-aa06-4f8c-915a-df7122f45f90.png"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">73 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src=""/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 23,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">28 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+</div>
+<!-- three div banner image -->
+<div class="container-image-banner">
+<img alt="" src="https://www.technolife.com/image/banner_CenterTripletBanners_HZQixd_5aa44b67-be51-4a66-bb72-1ae716e4c833.png"/>
+<img alt="" src="https://www.technolife.com/image/banner_CenterTripletBanners_sUHQ2j_1d6aacbe-e546-44b6-8d18-7ab993ae132c.png"/>
+<img alt="" src="https://www.technolife.com/image/banner_CenterTripletBanners_vzxsOg_688078d7-b840-45b9-a0b4-a35c2c0dc4c5.png"/>
+</div>
+<!--Smart flagships -->
+<div class="header-carousel-container2">
+<h2 class="h2-off-carousel2">پرچمداران هوشمند</h2>
+<div class="icon-carousel-all-display">
+<h3 class="display-icon2">نمایش همه</h3>
+<i class="fa-solid fa-arrow-left" id="left-icon"></i>
+</div>
+</div>
+<div class="carousel-product-container2">
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-165862_4763200c-a08d-44cf-ad58-cfa5a34802d3.png"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">23 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-59177_9d9b7e4a-7e12-4787-bd8a-4afe9326bac3.png">
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">36 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-78111_88f3841f-186e-4fb3-a519-89f6967547ab.png">
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 140,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-163745_d27b1451-5ee0-48b0-977a-0458cc81679e.png">
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">73 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-69610_dcb93d6f-a847-4fed-8ab4-d05756d05a8e.png">
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 23,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+</div>
+<!-- the best mobail div html code -->
+<h1 style="margin-right: 43%; margin-top: 50px;">برترین های موبایل</h1>
+<div class="the-best-phone">
+<div class="item-the-best-phone">
+<img alt="" src="https://www.technolife.com/image/static_phone_samsung_new.png"/>
+<h2>سامسونگ</h2>
+</div>
+<div class="item-the-best-phone">
+<img alt="" src="https://www.technolife.com/image/static_phone_poco_new.png"/>
+<h2>پوکو</h2>
+</div>
+<div class="item-the-best-phone">
+<img alt="" src="https://www.technolife.com/image/static_phone_iphone_new.png"/>
+<h2>ایفن</h2>
+</div>
+<div class="item-the-best-phone">
+<img alt="" src="https://www.technolife.com/image/static_phone_honor_new.png"/>
+<h2>انر</h2>
+</div>
+<div class="item-the-best-phone">
+<img alt="" src="https://www.technolife.com/image/static_phone_xiaomi_new.png"/>
+<h2>شیامی</h2>
+</div>
+</div>
+<!-- banner gold image -->
+<img alt="" class="banner-gold-image" src="https://www.technolife.com/image/banner_SingleFullWidthBanner_HbqauE_769699ff-58b6-43bb-b2a4-e212c620033b.png"/>
+<!-- carousel 3 -->
+<div class="header-carousel-container2">
+<h2 class="h2-off-carousel2"> لپتاپ ها در تکنولایف</h2>
+<div class="icon-carousel-all-display">
+<h3 class="display-icon2">نمایش همه</h3>
+<i class="fa-solid fa-arrow-left" id="left-icon"></i>
+</div>
+</div>
+<div class="carousel-product-container2">
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-67749_a52e39a7-434e-40c4-bb04-56551ac51688.png"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-107097_18c5ad00-aec5-4b5c-bf58-3494810d9586.png"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-61558_9a42acf0-4aa0-41cc-a2d0-564d6200902d.png"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 140,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-61558_9a42acf0-4aa0-41cc-a2d0-564d6200902d.png"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+                ظرفیت 2 ترابایت رم...
+            </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+</div>
+<!-- the best laptop container -->
+<div class="container-best-laptop">
+<div class="item-container-best-laptop">
+<img alt="" src="https://www.technolife.com/image/static_laptop_asus_new.png"/>
+<h3>ایسوس</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-laptop">
+<img alt="" src="https://www.technolife.com/image/static_laptop_hp_new.png"/>
+<h3>اچ پی</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-laptop">
+<img alt="" src="https://www.technolife.com/image/static_laptop_mac_new.png"/>
+<h3>مک بوک</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-laptop">
+<img alt="" src="https://www.technolife.com/image/static_laptop_lenovo_new.png"/>
+<h3>لنوو</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-laptop">
+<img alt="" src="https://www.technolife.com/image/static_laptop_aser_new.png"/>
+<h3>ایسر</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+</div>
+<!-- banner 2 -->
+<div class="banner-image-buy">
+<img alt="" src="https://www.technolife.com/image/banner_FirstTwinBanners_mpMbdA_cc33bf99-e6c9-4b6b-b2d6-2b196db3c21f.png"/>
+<img alt="" src="https://www.technolife.com/image/banner_FirstTwinBanners_8Ro6HM_3739b67b-e493-46c3-a97a-f1e448277c77.png"/>
+</div>
+<div class="h-container">
+<div class="category-box">
+<h2>گوشی بر اساس ویژگی</h2>
+<div class="grid-container">
+<div class="grid-item">5G</div>
+<div class="grid-item">دوربین</div>
+<div class="grid-item">گیمینگ</div>
+<div class="grid-item">شارژ سریع</div>
+<div class="grid-item">ضد آب</div>
+<div class="grid-item">باتری</div>
+</div>
+</div>
+<div class="category-box">
+<h2>گوشی بر اساس قیمت</h2>
+<div class="price-grid">
+<div class="price-item">گوشی ساده و ارزان</div>
+<div class="price-item">تا ۱۵ میلیون</div>
+<div class="price-item">تا ۵۰ میلیون</div>
+<div class="price-item">تا ۵ میلیون</div>
+<div class="price-item">تا ۳۰ میلیون</div>
+<div class="price-item">تا ۷۵ میلیون</div>
+</div>
+</div>
+</div>
+<!-- the best hands free banner -->
+<!-- <h1 style="display: flex; justify-content: center; align-items: center; text-align: center; margin-top: 60px;">برترین های هندزفری</h1>
+<div class="container-best-hand-free">
+<div class="item-container-best-hand-free">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-40996_78596d08-1e51-11ef-841f-9f7f9f3a37ea.png"/>
+<h3>کیوسی وای</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-hand-free">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-139597_5e8cc756-87e1-11f0-bea5-17f082fe705a.png"/>
+<h3>هایلو</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-hand-free">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-141900_f0e4be2a-9df2-11f0-adf2-b1a88a0099f6.png"/>
+<h3>شیامی</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-hand-free">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-122356_c9cf84a5-556d-4ad7-bdfe-b9ed08ecd898.png"/>
+<h3>اپل</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-hand-free">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-122831_0459cdbf-b5ea-41fd-9a5d-85d63e737b84.png"/>
+<h3>سامسونگ</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-hand-free">
+<img alt="" src="https://www.technolife.com/image/small_product-TLP-81050_6d3febc2-4af6-4b95-a185-a0f72ee5af4f.png"/>
+<h3>هواوی</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-container-best-hand-free">
+<img alt="" src=""/>
+<h3>انکر</h3>
+<button class="add-to-cart">افزودن به سبد</button></div>
+</div>
+<!-- bannder 4 -->
+<div class="banner-image-buy2">
+<img alt="" src="image/ronix-banner.webp"/>
+<img alt="" src="image/monitor-banner.webp"/>
+</div> -->
+<!-- berand -->
+<div class="berand-container">
+<div class="item-berand-container" style=" border-top-right-radius: 14px; border-bottom-right-radius: 14px; width: 70%; height: 99%; background: linear-gradient(90deg, #0079b1, #1b3570);">
+<h1 style="color: white;">برند های منتخب</h1>
+</div>
+<div class="next-circle-image" style="display: flex; justify-content: center; align-items: center; text-align: center;">
+<i class="fa-solid fa-chevron-right" style="width: 50px; height: 50px; margin-top: 35px; "></i>
+</div>
+<div class="item-berand-container">
+<img alt="" src="image/logo-apple.webp"/>
+</div>
+<div class="item-berand-container">
+<img alt="" src="image/logo-samsong.webp"/>
+</div>
+<div class="item-berand-container">
+<img alt="" src="image/logo-nokia.webp"/>
+</div>
+<div class="item-berand-container">
+<img alt="" src="image/logo-xiaomi.webp"/>
+</div>
+<div class="item-berand-container">
+<img alt="" src="image/logo-woavy.webp"/>
+</div>
+<div class="next-circle-image" style="display: flex; justify-content: center; align-items: center; text-align: center;">
+<i class="fa-solid fa-chevron-left" style="width: 50px; height: 50px; margin-top: 35px; "></i>
+</div>
+</div>
+<!-- carousel 4 -->
+<div class="header-carousel-container2">
+<h2 class="h2-off-carousel2">کامپیوتر و تجهیزات</h2>
+<div class="icon-carousel-all-display">
+<h3 class="display-icon2">نمایش همه</h3>
+<i class="fa-solid fa-arrow-left" id="left-icon"></i>
+</div>
+</div>
+<div class="carousel-product-container2">
+<div class="item-product-carousle">
+<img alt="" src="image/computer1.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/computer2.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/computer3.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 140,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/computer4.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/computer5.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 23,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+</div>
+<!-- Household kitchen  -->
+<div class="container">
+<div class="row">
+<div class="item">
+<img alt="محصول 1" src="image/kitchet1.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchen2.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchet.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchen4.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchen5.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchen6.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchen7.webp"/>
+</div>
+</div>
+<div class="row">
+<div class="item">
+<img alt="محصول 1" src="image/kitchet8.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchen9.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchen10.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchet11.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitcchen12.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchen13.webp"/>
+</div>
+<div class="item">
+<img alt="محصول 1" src="image/kitchen14.webp"/>
+</div>
+</div>
+</div>
+
+<div class="container-kitchen">
+    <div class="row">
+        <div class="item-container-kitchen">
+            <img src="image/kitchet1.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchen2.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchet.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchen4.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchen5.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchen6.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchen7.webp" alt="">
+        </div>
+    </div>
+ 
+
+    <div class="row">
+        <div class="item-container-kitchen">
+            <img src="image/kitchet8.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchen9.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchen10.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchet11.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitcchen12.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchen13.webp" alt="">
+        </div>
+        <div class="item-container-kitchen">
+            <img src="image/kitchen14.webp" alt="">
+        </div>
+    </div>
+ 
+</div>
+<!-- banner 5 -->
+<div class="banner-image-buy2">
+<img alt="" src="image/spiker-banner.webp"/>
+<img alt="" src="image/lenovo-banner.webp"/>
+</div>
+<!-- carousel 6 -->
+<div class="header-carousel-container2">
+<h2 class="h2-off-carousel2" style="margin-top: 30px;">لوازم جانبی منتخب</h2>
+<div class="icon-carousel-all-display">
+</div>
+</div>
+<div class="carousel-product-container2">
+<div class="item-product-carousle">
+<img alt="" src="image/home1.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/home3.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">12 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/home4.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 140,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">17 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/home5.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/home6.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 23,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">17 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+</div>
+<!-- carousel7 -->
+<div class="header-carousel-container2">
+<h2 class="h2-off-carousel2" style="margin-top: 30px;">لوازم خانگی تکنولایف</h2>
+<div class="icon-carousel-all-display">
+<h3 class="display-icon2">نمایش همه</h3>
+<i class="fa-solid fa-arrow-left" id="left-icon"></i>
+</div>
+</div>
+<div class="carousel-product-container2">
+<div class="item-product-carousle">
+<img alt="" src="image/homeapp1.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">14 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/homeapp2.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">15 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/homeapp3.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 140,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">16 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/homeapp4.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 104,900,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">15 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+<div class="item-product-carousle">
+<img alt="" src="image/homeapp5.webp"/>
+<span style="margin-top: 10px; margin-right: 15px;">تبلت اپل مدلipad pro 11 inch M2 <br/>
+            ظرفیت 2 ترابایت رم...
+        </span>
+<div class="detials-carousle-product">
+<div>
+<h4 style="margin-right: 80px; ">تومان 23,000 </h4>
+<del style="margin-right: 80px; margin-top: -46px;">119,790,000</del>
+</div>
+<div>
+<span class="span-off">13 %</span>
+</div>
+</div>
+<button class="add-to-cart">افزودن به سبد</button></div>
+</div>
+<!-- footer -->
+<footer style="margin-top: 250px;">
+<div class="footer-container">
+<div class="footer-section" data-aos="fade-up" data-aos-delay="100">
+<h3>درباره ما</h3>
+<p>شما در این سایت به راحتی میتوانید خرید کنید و از تخفیفات ما لذت ببرید  با ارامش خریداری کنید</p>
+<div class="social-icons">
+<a class="social-icon" href="#"><i class="fab fa-facebook-f"></i></a>
+<a class="social-icon" href="#"><i class="fab fa-twitter"></i></a>
+<a class="social-icon" href="#"><i class="fab fa-instagram"></i></a>
+<a class="social-icon" href="#"><i class="fab fa-pinterest"></i></a>
+</div>
+</div>
+<div class="footer-section" data-aos="fade-up" data-aos-delay="200">
+<h3>پر فروشترین  محصولات</h3>
+<ul>
+<li><a href="#"><i class="fas fa-envelope"></i> ایفن 16 پرو مکس</a></li>
+<li><a href="#"><i class="fas fa-question-circle"></i> گلکسی اس 25 ultra</a></li>
+<li><a href="#"><i class="fas fa-truck"></i>گوشی های پوکو</a></li>
+<li><a href="#"><i class="fas fa-map-marker-alt"></i> گوشی های شیامی</a></li>
+</ul>
+</div>
+<div class="footer-section" data-aos="fade-up" data-aos-delay="300">
+<h3>امکانات سایت</h3>
+<ul>
+<li><a href="#"><i class="fas fa-shield-alt"></i> امنیست</a></li>
+<li><a href="#"><i class="fas fa-file-alt"></i> مقاله ها</a></li>
+<li><a href="#"><i class="fas fa-briefcase"></i> درباره بنامه نویس</a></li>
+<li><a href="#"><i class="fas fa-newspaper"></i> درباره شرکت</a></li>
+</ul>
+</div>
+<div class="footer-section" data-aos="fade-up" data-aos-delay="400">
+<h3>یک شروع سریع</h3>
+<p>ما را دنبال کنید و از خرید از سایت ما لذت ببرید</p>
+<div class="subscribe-form">
+<input placeholder="ایمیل را وارد کنید" type="email"/>
+<button><i class="fas fa-paper-plane"></i></button>
+</div>
+</div>
+</div>
+<div class="copyright">
+        © 2025 <a href="#">تکنولایف</a>. تمام حقوق معنوی و مادری این سایت متعلق به این ایت است <i class="fas fa-heart" style="color: #e74c3c;"></i> خرید از سایت تکنولایف.
+    </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
